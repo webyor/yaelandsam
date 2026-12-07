@@ -87,11 +87,11 @@ window.LANG.en = {
 
   schedule: {
     title: "Tentative Schedule",
-    cocktailTime: "6:00 PM – 7:00 PM",
+    cocktailTime: "4:30 PM – 5:30 PM",
     cocktail: "Cocktail Hour",
-    ceremonyTime: "7:00 PM – 7:30 PM",
+    ceremonyTime: "5:30 PM – 6:00 PM",
     ceremony: "Chuppah Ceremony",
-    receptionTime: "7:30 PM – 12:30 AM",
+    receptionTime: "6:00 PM – 12:30 AM",
     reception: "Reception",
     note: "Hours are subject to change and will be finalized closer to the event date.",
   },

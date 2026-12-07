@@ -86,11 +86,11 @@ window.LANG.ru = {
 
   schedule: {
     title: "Предварительная программа",
-    cocktailTime: "18:00 – 19:00",
+    cocktailTime: "16:30 – 17:30",
     cocktail: "Фуршет",
-    ceremonyTime: "19:00 – 19:30",
+    ceremonyTime: "17:30 – 18:00",
     ceremony: "Церемония хупы",
-    receptionTime: "19:30 – 00:30",
+    receptionTime: "18:00 – 00:30",
     reception: "Банкет",
     note: "Время может измениться и будет окончательно определено ближе к дате мероприятия.",
   },

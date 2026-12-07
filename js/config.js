@@ -6,11 +6,11 @@
  * While it is empty, the RSVP and food-allergy forms show a message
  * saying replies are not open yet instead of pretending to send.
  *
- * WEDDING_START: the countdown target. 6:00 PM New York time (EDT, UTC-4)
+ * WEDDING_START: the countdown target. 4:30 PM New York time (EDT, UTC-4)
  * on June 20, 2027, when the cocktail hour starts.
  */
 window.SITE_CONFIG = Object.freeze({
   FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbyH-15el-rKFqw5ghwxMjFMofvC8zWT1uD2yAKUh8lhUFeIVpsba0nJSTrxrCiawayz/exec",
-  WEDDING_START: "2027-06-20T18:00:00-04:00",
+  WEDDING_START: "2027-06-20T16:30:00-04:00",
   DEFAULT_LANG: "en",
 });

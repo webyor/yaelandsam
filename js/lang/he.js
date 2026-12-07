@@ -86,11 +86,11 @@ window.LANG.he = {
 
   schedule: {
     title: "לוח זמנים משוער",
-    cocktailTime: "18:00 – 19:00",
+    cocktailTime: "16:30 – 17:30",
     cocktail: "קבלת פנים",
-    ceremonyTime: "19:00 – 19:30",
+    ceremonyTime: "17:30 – 18:00",
     ceremony: "טקס החופה",
-    receptionTime: "19:30 – 00:30",
+    receptionTime: "18:00 – 00:30",
     reception: "מסיבה וארוחה",
     note: "השעות עשויות להשתנות ויסוכמו סופית לקראת מועד האירוע.",
   },
